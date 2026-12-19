@@ -1,0 +1,8 @@
+{
+  "name": "RbcTcsWorld-EPMS",
+  "tests": 79,
+  "result": "79 / 79",
+  "passed": 79,
+  "skipped": 0,
+  "counted_from": "JUnit reports of the latest green CI run on the default branch"
+}
